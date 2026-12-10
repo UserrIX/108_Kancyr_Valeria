@@ -41,3 +41,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
   .compact-feature{grid-template-columns:1fr;gap:20px}
   .photo.square-photo,.square-photo{width:min(100%,300px);height:auto;aspect-ratio:1/1;max-height:none;margin:0 auto}
 }
+
+/* КубГУ: фото целиком, в родных пропорциях */
+.photo.kubgu-photo{width:100%;max-width:440px;height:auto;max-height:none;justify-self:center}
+.compact-feature,.memory-side{grid-template-columns:minmax(0,1fr) minmax(0,440px)}
+@media(max-width:760px){.compact-feature,.memory-side{grid-template-columns:minmax(0,1fr)}}
